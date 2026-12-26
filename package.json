@@ -37,8 +37,8 @@
   "author": "Andrea Carraro <me@andreacarraro.it>",
   "license": "ISC",
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.0",
-    "@changesets/cli": "^2.27.8",
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.2.0",
     "@tsconfig/node18": "^18.2.2",
     "@types/qs": "^6.9.7",
     "@vitest/coverage-v8": "^5.1.2",
