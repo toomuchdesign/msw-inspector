@@ -1,5 +1,7 @@
 import type { LifeCycleEventsMap } from 'msw';
-import type { SetupWorker } from 'msw/browser';
+import type { SetupWorker } from 'msw/browser' with {
+  'resolution-mode': 'import',
+};
 import type { SetupServer } from 'msw/node';
 import { defaultRequestLogger } from './defaultRequestLogger';
 import { makeErrorMessage } from './makeErrorMessage';
