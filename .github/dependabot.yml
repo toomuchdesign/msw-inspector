@@ -7,6 +7,9 @@ updates:
     cooldown:
       default-days: 5
     groups:
+      changesets-packages:
+        patterns:
+          - '@changesets/*'
       vitest:
         patterns:
           - 'vitest'
@@ -19,6 +22,9 @@ updates:
     cooldown:
       default-days: 5
     groups:
+      changesets-action:
+        patterns:
+          - 'changesets/action'
       upload-download-artifact:
         patterns:
           - 'actions/upload-artifact'
